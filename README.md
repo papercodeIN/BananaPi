@@ -27,6 +27,19 @@
 - 📺 **[Banana Pi CM5 Pro](https://www.youtube.com/playlist?list=PLxrSjjYyzaaIJwhcOY5QQZcM9CcAJ7ojp)**  
 ---
 
+## **📥 Download Center**
+
+Every OS image and flashing tool in one place — **[download.md](download.md)**.
+
+| Download | Direct link |
+|----------|-------------|
+| BPI-CM5 Pro OS images | [os-cm5-pro](https://github.com/papercodeIN/BananaPi/releases/tag/os-cm5-pro) |
+| BPI-M4 Zero OS images | [os-m4-zero](https://github.com/papercodeIN/BananaPi/releases/tag/os-m4-zero) |
+| BPI-P2 Pro OS images | [os-p2-pro](https://github.com/papercodeIN/BananaPi/releases/tag/os-p2-pro) |
+| BPI-Forge1 OS images | [os-forge1](https://github.com/papercodeIN/BananaPi/releases/tag/os-forge1) |
+| Software & flashing tools | [software-tools](https://github.com/papercodeIN/BananaPi/releases/tag/software-tools) |
+
+---
 
 ## **Default Login Credentials**
 Below are the default login credentials based on your Banana Pi model:
